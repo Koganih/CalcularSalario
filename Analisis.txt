@@ -1,0 +1,17 @@
+Análisis
+1. Diferencia entre métodos con y sin retorno
+Los métodos sin retorno (void) realizan acciones, pero no devuelven ningún valor. Se utilizan principalmente para mostrar información o ejecutar procesos, como mostrarSalario().
+En cambio, los métodos con retorno devuelven un valor que puede ser utilizado posteriormente en el programa. Por ejemplo, calcularBono() y calcularSalarioTotal() retornan valores numéricos, mientras que aplicaDescuento() retorna un valor booleano. Estos métodos permiten hacer cálculos y tomar decisiones.
+
+2. Reutilización de métodos
+El método calcularSalarioTotal() reutiliza el método calcularBono() en lugar de repetir la operación. Esto evita duplicar código, facilita el mantenimiento y hace el programa más claro. Si en algún momento cambia la forma de calcular el bono, solo se modifica en un único lugar.
+
+3. Separación de responsabilidades
+Cada clase tiene una función específica:
+Empleado se encarga de los datos y cálculos individuales.
+
+Empresa administra el conjunto de empleados y realiza operaciones generales.
+
+Main controla la ejecución del programa.
+
+Esta separación permite que el código sea más organizado, fácil de entender y más sencillo de modificar o ampliar.
